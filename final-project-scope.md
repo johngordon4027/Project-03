@@ -11,3 +11,4 @@ Opening a Store
 ---
 ### Exclusions
 #### Something I will not include will be the unnecessary use of complex digital software for the store's computer operating system. Choosing a simple interface for employees to interact with when checking customers out or returning item's is a lot more useful than having the most complex version right away. Another thing I will avoid would be an excessive startup cost. This includes expensive furniture and unnecessary renovations. 
+johngordon4027.github.io
